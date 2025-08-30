@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed48bbfb51d52c4ca4f822c2b56a98a, type: 3}
+  m_Name: BankEvent-1
+  m_EditorClassIdentifier: 
+  code: BankEvent-1
+  phase: 01010101
+  disposable: 1
+  Sprite: {fileID: 21300000, guid: 3fa7640c367fc4d4c8be7f491ed2cdc7, type: 3}
+  imageChange: 1
+  isUsingImage: 0
+  EventNumber: 0
+  ButtonSprite:
+  - {fileID: 21300000, guid: 292c99160bd78944999223dd39a32aa1, type: 3}
+  - {fileID: 21300000, guid: 1d37f56950e264148a548ea1128ca54d, type: 3}
+  Condition: []
+  OpeningEvent: []
+  Events1:
+  - Key: {fileID: 11400000, guid: 4750c9b5f57cf1a419e6c1899d978cb7, type: 2}
+    Value: 25
+  Events2:
+  - Key: {fileID: 11400000, guid: c74ce9c7b3af33448aaf351058f4f261, type: 2}
+    Value: 2
+  Events3: []
+  Events4: []
+  NextEvents:
+  - {fileID: 11400000, guid: 84c84660c7a9b3c40bc5756c4ee0fafc, type: 2}
+  - {fileID: 11400000, guid: ca37b822a53e8d9459cfdf84c3c80442, type: 2}
+  FalseEvents: []

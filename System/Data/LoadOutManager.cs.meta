@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 395c3ac3468d2654ab89c407f80d4ad7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - propertySO: {fileID: 11400000, guid: c931226e88d3b0c4eb526734ea9d10ea, type: 2}
+  - relicsList: {fileID: 11400000, guid: 18eda6bf5cbeff04aa7f09df2cf56b44, type: 2}
+  - itemList: {fileID: 11400000, guid: 61bde2a10c1c1f24f80b568fa641c45d, type: 2}
+  executionOrder: -1
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

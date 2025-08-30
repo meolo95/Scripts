@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Fire1-08
+  m_EditorClassIdentifier: 
+  volume: 70
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: ea583a94634a79b45b351d601b8b06de, type: 3}
+    background: {fileID: 21300000, guid: e38896e95d1738447a527c21ef46fdce, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: f860a7ae327d95a4aa836bd85fa9f4ff, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-056-Name
+  hp: 200
+  eliteHp: 300
+  dealAmount: -78
+  rate: 1
+  elementtype: 1
+  behavior: {fileID: 11400000, guid: 11bd49771b780dc40b80dad385cd56dd, type: 2}
+  protectionValue: 99
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 8
+  Value: 105
+  position: 1
+  isBoss: 0
+  description: Enemy-056-Description
+  sound: FireVoice08
+  FirstBuffs:
+  - Key: 97
+    Value: 1
+  - Key: 99
+    Value: 1
+  EliteBuffs:
+  - Key: 97
+    Value: 1
+  - Key: 99
+    Value: 1
+  EnemyNumber: 56

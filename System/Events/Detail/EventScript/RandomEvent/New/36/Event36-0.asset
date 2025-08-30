@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed48bbfb51d52c4ca4f822c2b56a98a, type: 3}
+  m_Name: Event36-0
+  m_EditorClassIdentifier: 
+  code: Event36-0
+  phase: 01010101
+  disposable: 1
+  Name: 
+  Sprite: {fileID: 21300000, guid: 176346f738b1b8f4bb7702276b9fc31d, type: 3}
+  imageChange: 0
+  isUsingImage: 1
+  EventNumber: 36
+  buttonNumber: 0
+  addNumber: 0
+  ButtonDescription: []
+  ButtonSprite:
+  - {fileID: 21300000, guid: 6de2856e73921154c8bbe64b654a41a2, type: 3}
+  - {fileID: 21300000, guid: 11053036dda324b4992ba32df90c11f1, type: 3}
+  AddDescription: []
+  Condition: []
+  OpeningEvent: []
+  Events1:
+  - Key: {fileID: 11400000, guid: 04421f7aaf489cf4b92ed8d476bad94d, type: 2}
+    Value: 0
+  Events2: []
+  Events3: []
+  Events4: []
+  NextEvents:
+  - {fileID: 11400000, guid: d81dbbe359df8e84991e9197ff38c4d9, type: 2}
+  FalseEvents: []

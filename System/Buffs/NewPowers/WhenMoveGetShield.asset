@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: WhenMoveGetShield
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 16
+  thisBuff: 16
+  active: {fileID: 0}
+  newBuff: 16
+  description:
+    header: Buff-016-Name
+    description: Buff-016-Description
+  sprite: {fileID: 21300000, guid: 173490f20b72196458dbcbeb8b86e0a4, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive: []
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive:
+  - Key: {fileID: 11400000, guid: ec32f87574277954f86a5beab72280a0, type: 2}
+    Value: 0
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

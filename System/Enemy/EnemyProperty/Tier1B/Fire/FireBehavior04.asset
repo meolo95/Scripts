@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bde536ef054aa4429ff6b0675afe6fc, type: 3}
+  m_Name: FireBehavior04
+  m_EditorClassIdentifier: 
+  state: 2
+  attributeCode: Fire
+  code: 04
+  CurrentTarget: {fileID: 0}
+  CurrentLine: []
+  AttackActives:
+  - actives:
+      Key: []
+      Value: 7
+      Third: 7
+    combat: 0
+    NextState: 1
+    type: 0
+    Limit: []
+  ShieldActives:
+    actives:
+      Key: []
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  CurseActives:
+    actives:
+      Key:
+      - Key: {fileID: 11400000, guid: 695ba9bc48496f642911e6b19f878918, type: 2}
+        Value: 5
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 4
+    type: 1
+    Limit: []
+  BlessActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 1
+    type: 1
+    Limit: []
+  AttackHybridActives:
+    actives:
+      Key:
+      - Key: {fileID: 11400000, guid: fe2a42f28a30bf844b82f372e1f2319a, type: 2}
+        Value: 5
+      - Key: {fileID: 11400000, guid: 82a9028f10569d245984723b751adb37, type: 2}
+        Value: 5
+      Value: 6
+      Third: 0
+    combat: 0
+    NextState: 2
+    type: 0
+    Limit: []
+  ShieldHybridActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  MoveActives: []
+  MeleeActives: []
+  CurrentActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  IsAfterBehavior: 0
+  movingType: {fileID: 11400000, guid: b640465e5f4082c47b069de074c9b7c0, type: 2}
+  nextCell: {fileID: 0}
+  isCertainMelee: 0
+  actDescription:
+    Description: []
+    activePair: []

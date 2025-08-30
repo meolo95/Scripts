@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb4f8f338eb276348adb4c34a4a12f75, type: 3}
+  m_Name: MeleeBreakArmor
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: a91c5d5addd007e4dbf349422b36d5f0, type: 2}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uB300\uC0C1\uC758 \uBC29\uC5B4\uB3C4\uB97C {n} \uAC10\uC18C\uC2DC\uD0B5\uB2C8\uB2E4."
+  elementType: 0
+  IsMeleeTarget: 1
+  length: 4

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d11ead64831794649ab52ba3dfb47a5a, type: 3}
+  m_Name: EaseList
+  m_EditorClassIdentifier: 
+  easeList:
+  - newEase:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.19701692
+        value: 0.43308306
+        inSlope: 0.78197896
+        outSlope: 0.78197896
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.9904928
+        outWeight: 0.4778582
+      - serializedVersion: 3
+        time: 0.50079024
+        value: 0.500291
+        inSlope: -0.022029173
+        outSlope: -0.022029173
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.71284515
+      - serializedVersion: 3
+        time: 0.831737
+        value: 0.61370564
+        inSlope: 0.8688767
+        outSlope: 0.8688767
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.68292576
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4

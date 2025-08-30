@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed48bbfb51d52c4ca4f822c2b56a98a, type: 3}
+  m_Name: TutorialStair-0
+  m_EditorClassIdentifier: 
+  code: TutorialStair-0
+  phase: 01010101
+  disposable: 1
+  Name: 
+  Sprite: {fileID: 21300000, guid: c0097e782847e9442a0a14b951de7853, type: 3}
+  imageChange: 0
+  isUsingImage: 0
+  EventNumber: 0
+  buttonNumber: 0
+  addNumber: 0
+  ButtonDescription: []
+  ButtonSprite:
+  - {fileID: 21300000, guid: e2f3edc8cc9b00440b00d8f4158d9186, type: 3}
+  AddDescription: []
+  Condition: []
+  OpeningEvent:
+  - Key: {fileID: 11400000, guid: e3b3270ec623a124fb7ded6f5bbfa98d, type: 2}
+    Value: 0
+  Events1:
+  - Key: {fileID: 11400000, guid: d2fbffaf4fd781047b9dafef8f0916d2, type: 2}
+    Value: 0
+  - Key: {fileID: 11400000, guid: 34612d23bfb31154fb75726a2e313adf, type: 2}
+    Value: 0
+  Events2: []
+  Events3: []
+  Events4: []
+  NextEvents: []
+  FalseEvents: []

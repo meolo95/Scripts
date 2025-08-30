@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: LightningTriple
+  m_EditorClassIdentifier: 
+  volume: 5
+  tier: 2
+  cardNumber: 10
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 1
+  cardType: 2
+  cardElemental: 5
+  propertyType: 0
+  cost: 3
+  sprite: {fileID: 21300000, guid: bbf1d3bdf5e65054db6860b1761bced5, type: 3}
+  money: 10
+  unLock: 0
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: 7a1e48ddcfe15c048942c1348f1daa9f, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: 7a1e48ddcfe15c048942c1348f1daa9f, type: 3}
+  TierJem: {fileID: 21300000, guid: e826ac0f8e98473409a94678f13549e4, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 0
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: a814ddcdca67469488c5622d0271668b, type: 2}
+      Value: 9
+    - Key: {fileID: 11400000, guid: a814ddcdca67469488c5622d0271668b, type: 2}
+      Value: 9
+    - Key: {fileID: 11400000, guid: a814ddcdca67469488c5622d0271668b, type: 2}
+      Value: 9
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: a814ddcdca67469488c5622d0271668b, type: 2}
+      Value: 11
+    - Key: {fileID: 11400000, guid: a814ddcdca67469488c5622d0271668b, type: 2}
+      Value: 11
+    - Key: {fileID: 11400000, guid: a814ddcdca67469488c5622d0271668b, type: 2}
+      Value: 11
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 3

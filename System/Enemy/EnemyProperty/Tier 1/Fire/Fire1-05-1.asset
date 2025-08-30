@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Fire1-05-1
+  m_EditorClassIdentifier: 
+  volume: 35
+  portrait:
+    baseCharacter: {fileID: 0}
+    background: {fileID: 21300000, guid: 0eb3875032b9532469516a04aebcc83b, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: df9d740f75ba98440b37221e9faa3e20, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-050-Name
+  hp: 78
+  eliteHp: 100
+  dealAmount: -57
+  rate: 1
+  elementtype: 1
+  behavior: {fileID: 11400000, guid: a0a57fa2efca054458284bc4caafb6e0, type: 2}
+  protectionValue: 100
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 5
+  Value: 64
+  position: 1
+  isBoss: 0
+  description: Enemy-050-Description
+  sound: WindVoice02
+  FirstBuffs:
+  - Key: 41
+    Value: 30
+  - Key: 2
+    Value: 20
+  EliteBuffs:
+  - Key: 41
+    Value: 30
+  - Key: 2
+    Value: 15
+  EnemyNumber: 50

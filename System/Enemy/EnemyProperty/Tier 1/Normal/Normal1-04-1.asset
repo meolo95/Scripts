@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Normal1-04-1
+  m_EditorClassIdentifier: 
+  volume: 17
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: bf9246e6cbf5f6a468630d07b129f433, type: 3}
+    background: {fileID: 21300000, guid: b3325509118335a40980179202cf48c7, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: a00bf91f8dfd07a49b631fec03847a17, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-054-Name
+  hp: 53
+  eliteHp: 65
+  dealAmount: -42
+  rate: 1
+  elementtype: 0
+  behavior: {fileID: 11400000, guid: 229f262cac3ee344681c27842fb17cea, type: 2}
+  protectionValue: 100
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 2
+  tier: 4
+  Value: 39
+  position: 1
+  isBoss: 0
+  description: Enemy-054-Description
+  sound: NormalVoice04-1
+  FirstBuffs:
+  - Key: 88
+    Value: 2
+  - Key: 45
+    Value: 2
+  EliteBuffs:
+  - Key: 88
+    Value: 4
+  - Key: 45
+    Value: 4
+  EnemyNumber: 54

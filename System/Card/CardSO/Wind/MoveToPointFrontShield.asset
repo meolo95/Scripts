@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: MoveToPointFrontShield
+  m_EditorClassIdentifier: 
+  volume: 6
+  tier: 3
+  cardNumber: 118
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 2
+  cardType: 0
+  cardElemental: 4
+  propertyType: 0
+  cost: 1
+  sprite: {fileID: 21300000, guid: b411890e28f9b2346b8462b2e2c27044, type: 3}
+  money: 15
+  unLock: 2
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: 78244cf92418fa74bb26ae7942bb2d79, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: 78244cf92418fa74bb26ae7942bb2d79, type: 3}
+  TierJem: {fileID: 21300000, guid: 05b3e8e917175724098ac5d771b67188, type: 3}
+  CardTarget: 2
+  isCurse: 0
+  isRanged: 1
+  range: {fileID: 11400000, guid: c1161d37cbcd1194bb545aab1ea00968, type: 2}
+  Limit:
+  - {fileID: 11400000, guid: c1161d37cbcd1194bb545aab1ea00968, type: 2}
+  - {fileID: 11400000, guid: 91bc6c8e807ed0f4999b03cc80267f8b, type: 2}
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 7b5aee9b18de33344916c764e33f859f, type: 2}
+      Value: 1
+    - Key: {fileID: 11400000, guid: 98080ff05d1fd0a4f84f7ac8bb309351, type: 2}
+      Value: 0
+    - Key: {fileID: 11400000, guid: ee7c345aaf02e964ab35edc549779435, type: 2}
+      Value: 9
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 7b5aee9b18de33344916c764e33f859f, type: 2}
+      Value: 1
+    - Key: {fileID: 11400000, guid: 98080ff05d1fd0a4f84f7ac8bb309351, type: 2}
+      Value: 0
+    - Key: {fileID: 11400000, guid: ee7c345aaf02e964ab35edc549779435, type: 2}
+      Value: 13
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 1

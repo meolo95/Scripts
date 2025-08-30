@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Water1-05
+  m_EditorClassIdentifier: 
+  volume: 28
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: e40fb7fe61aebd34384524653f4f4bf3, type: 3}
+    background: {fileID: 21300000, guid: 5f14a266b47c34245838e0f0ce94a448, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: a87b77bdb3872dd48989a616bdfb4c68, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-036-Name
+  hp: 62
+  eliteHp: 81
+  dealAmount: -37
+  rate: 1
+  elementtype: 2
+  behavior: {fileID: 11400000, guid: 9347feb840b78e14c9faa5e1d295a5b7, type: 2}
+  protectionValue: 1
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 5
+  Value: 63
+  position: 2
+  isBoss: 0
+  description: Enemy-036-Description
+  sound: WaterVoice05
+  FirstBuffs:
+  - Key: 70
+    Value: 15
+  EliteBuffs:
+  - Key: 70
+    Value: 30
+  - Key: 5
+    Value: 2
+  EnemyNumber: 36

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 718a134d7a561ad42a7870d8674b7ff8, type: 3}
+  m_Name: FireMult02
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: d3828d4c9cc9e2840aadf8a8da6d4ac9, type: 2}
+  activeTargets: {fileID: 11400000, guid: 7b2f486575922fb408e496f4445049a8, type: 2}
+  Description: "\uB300\uC0C1 \uB450\uCE78\uC5D0 <sprite=0>{n}\uC744 \uC90D\uB2C8\uB2E4."
+  elementType: 1
+  isTrueDamage: 0
+  Etype: 3

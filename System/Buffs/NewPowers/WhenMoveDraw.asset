@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: WhenMoveDraw
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 17
+  thisBuff: 17
+  active: {fileID: 0}
+  newBuff: 17
+  description:
+    header: Buff-017-Name
+    description: Buff-017-Description
+  sprite: {fileID: 21300000, guid: 84c740046b602ad478ea36fd9f54f0b9, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive: []
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive:
+  - Key: {fileID: 11400000, guid: a2430dea61f1dca4daedb2887528ae3b, type: 2}
+    Value: 0
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

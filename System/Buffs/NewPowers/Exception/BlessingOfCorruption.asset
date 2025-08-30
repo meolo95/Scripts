@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3698fa56de8a3ae49ae848680f7cf0a4, type: 3}
+  m_Name: BlessingOfCorruption
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 26
+  thisBuff: 26
+  active: {fileID: 0}
+  newBuff: 26
+  description:
+    header: Buff-026-Name
+    description: Buff-026-Description
+  sprite: {fileID: 21300000, guid: fe35f5a136dcc8e41946b279b688ccbe, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0

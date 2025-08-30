@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46286f2a6856b914b9399c40606ddb2f, type: 3}
+  m_Name: HealCells
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: 210462462ad13844886134776ec1167b, type: 2}
+  activeTargets: {fileID: 11400000, guid: 7b2f486575922fb408e496f4445049a8, type: 2}
+  Description: "\uB300\uC0C1 \uC601\uC5ED \uC804\uCCB4\uB97C {n}\uB9CC\uD07C \uD68C\uBCF5\uC2DC\uD0B5\uB2C8\uB2E4."
+  elementType: 3
+  CorruptionEffect: {fileID: 11400000, guid: 6dca381c6db5a1a41a02c626aa8f3e05, type: 2}
+  eType: 1

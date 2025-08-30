@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: SlingShot
+  m_EditorClassIdentifier: 
+  volume: 4
+  tier: 1
+  cardNumber: 151
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 0
+  cardType: 2
+  cardElemental: 3
+  propertyType: 0
+  cost: 1
+  sprite: {fileID: 21300000, guid: 06ed1a9af7d26154abc7a45bbf98f5dd, type: 3}
+  money: 5
+  unLock: 0
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: 2e049090c1754154faac48af932ba9e1, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: 2e049090c1754154faac48af932ba9e1, type: 3}
+  TierJem: {fileID: 21300000, guid: 4c8489663e306ad478341a8082989554, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 0
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: ee7ae31f797ddb94abab0b70fa932973, type: 2}
+      Value: 9
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: ee7ae31f797ddb94abab0b70fa932973, type: 2}
+      Value: 12
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 1

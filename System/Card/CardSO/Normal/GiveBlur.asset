@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: GiveBlur
+  m_EditorClassIdentifier: 
+  volume: 9
+  tier: 6
+  cardNumber: 186
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 0
+  cardType: 0
+  cardElemental: 0
+  propertyType: 0
+  cost: 4
+  sprite: {fileID: 21300000, guid: c9a261190b3e8174ba427b22707f9e08, type: 3}
+  money: 30
+  unLock: 4
+  isPackable: 1
+  isExtiction: 1
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: d3ba449fd59a6fb47829535e46496c76, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: d3ba449fd59a6fb47829535e46496c76, type: 3}
+  TierJem: {fileID: 21300000, guid: 33a040c36c9f06c4eb19f1d83c005d29, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 18bd8776ab244ce4aaa16443b43f7a26, type: 2}
+      Value: 1
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 18bd8776ab244ce4aaa16443b43f7a26, type: 2}
+      Value: 1
+    costMinus: 1
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 4

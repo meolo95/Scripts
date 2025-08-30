@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Wind1-10
+  m_EditorClassIdentifier: 
+  volume: 95
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: a6ed8de26c6b5a9448138fece62e1bfd, type: 3}
+    background: {fileID: 21300000, guid: ebe41e05d9961c64b93ecb0444163b4a, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 3542c5f52ba70b5499b4379b6c318daf, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-062-Name
+  hp: 1400
+  eliteHp: 2100
+  dealAmount: -110
+  rate: 1
+  elementtype: 4
+  behavior: {fileID: 11400000, guid: d5ba82404d992aa4698fb332d3179591, type: 2}
+  protectionValue: 100
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 10
+  Value: 300
+  position: 0
+  isBoss: 0
+  description: Enemy-062-Description
+  sound: non
+  FirstBuffs:
+  - Key: 108
+    Value: 1
+  EliteBuffs:
+  - Key: 108
+    Value: 1
+  EnemyNumber: 62

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdea00de171c5a24b84af643e3d3ef0c, type: 3}
+  m_Name: LaserFire02
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: 0e6c2f8e51477c74cad4199a92a39e31, type: 2}
+  activeTargets: {fileID: 11400000, guid: 6b1861cb8f17c444d975cbf2876ad7a6, type: 2}
+  Description: 
+  elementType: 1
+  isTrueDamage: 0
+  Etype: 1
+  direction: 2

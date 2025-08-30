@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 7bddb081883e5304e8def49508087298
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - elementCal: {fileID: 11400000, guid: 683a6acab9eed9a4cb87d86ba51a8beb, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

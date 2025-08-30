@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 146e22632d2a21249bb642eaa6b954f2, type: 3}
+  m_Name: DebuffList
+  m_EditorClassIdentifier: 
+  Property: []
+  cardSprites: {fileID: 11400000, guid: 56b59af50cb983447a92d5826a455299, type: 2}
+  fireS: {fileID: 21300000, guid: 81e71cdd998ea47458865f9ee7c1d885, type: 3}
+  waterS: {fileID: 21300000, guid: 81e71cdd998ea47458865f9ee7c1d885, type: 3}
+  windS: {fileID: 21300000, guid: 81e71cdd998ea47458865f9ee7c1d885, type: 3}
+  lightningS: {fileID: 21300000, guid: 81e71cdd998ea47458865f9ee7c1d885, type: 3}
+  earthS: {fileID: 21300000, guid: 81e71cdd998ea47458865f9ee7c1d885, type: 3}
+  normalS: {fileID: 21300000, guid: 81e71cdd998ea47458865f9ee7c1d885, type: 3}
+  noneS: {fileID: 0}

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Lightning1-01
+  m_EditorClassIdentifier: 
+  volume: 5
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 385f1c66dbbe8f143b2653a31ea9d8d4, type: 3}
+    background: {fileID: 21300000, guid: 7b686d15cda398743b9ffaf56989bd54, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 657bb5a6934aa584287eb4bd96de3b9a, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-005-Name
+  hp: 15
+  eliteHp: 24
+  dealAmount: -10
+  rate: 1
+  elementtype: 5
+  behavior: {fileID: 11400000, guid: 67c28b4a99088154a81d7e1f95fdd5c2, type: 2}
+  protectionValue: 1
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 1
+  Value: 11
+  position: 0
+  isBoss: 0
+  description: Enemy-005-Description
+  sound: LightningVoice01
+  FirstBuffs:
+  - Key: 5
+    Value: 3
+  - Key: 34
+    Value: 1
+  EliteBuffs:
+  - Key: 5
+    Value: 4
+  EnemyNumber: 5

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed48bbfb51d52c4ca4f822c2b56a98a, type: 3}
+  m_Name: Event48-0
+  m_EditorClassIdentifier: 
+  code: Event48-0
+  phase: 01010101
+  disposable: 1
+  Name: 
+  Sprite: {fileID: 21300000, guid: 5fed77e375608af44ac92b891ac41610, type: 3}
+  imageChange: 0
+  isUsingImage: 1
+  EventNumber: 48
+  buttonNumber: 0
+  addNumber: 0
+  ButtonDescription: []
+  ButtonSprite:
+  - {fileID: 21300000, guid: 11053036dda324b4992ba32df90c11f1, type: 3}
+  - {fileID: 21300000, guid: 11053036dda324b4992ba32df90c11f1, type: 3}
+  AddDescription: []
+  Condition:
+  - Key: {fileID: 11400000, guid: 8d32da89241847441924c7f343bf93c3, type: 2}
+    Value: 1
+  OpeningEvent: []
+  Events1:
+  - Key: {fileID: 11400000, guid: 0b1f9a564eca3f642abbb7aa436f140e, type: 2}
+    Value: 0
+  - Key: {fileID: 11400000, guid: b3646dc9297fd9b45a7e883169f2f77b, type: 2}
+    Value: -1
+  Events2: []
+  Events3: []
+  Events4: []
+  NextEvents:
+  - {fileID: 11400000, guid: 00cbbc58bf3ef7841b8ae7597897cc21, type: 2}
+  FalseEvents: []

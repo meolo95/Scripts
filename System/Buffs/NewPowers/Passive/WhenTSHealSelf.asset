@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: WhenTSHealSelf
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 40
+  thisBuff: 41
+  active: {fileID: 0}
+  newBuff: 41
+  description:
+    header: Buff-040-Name
+    description: Buff-040-Description
+  sprite: {fileID: 21300000, guid: dd305908faceb024c92aaf2cbfbdaf9d, type: 3}
+  IsMinus: 1
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive:
+  - Key: {fileID: 11400000, guid: 25c591a6d50c6a245b4caa8eb356021c, type: 2}
+    Value: 0
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

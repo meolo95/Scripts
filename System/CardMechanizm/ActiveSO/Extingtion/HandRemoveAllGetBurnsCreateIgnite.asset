@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1cb34435bac5c841aa824d74387daee, type: 3}
+  m_Name: HandRemoveAllGetBurnsCreateIgnite
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uC190\uC758 \uBAA8\uB4E0 \uD654\uC0C1 \uCE74\uB4DC\uB97C \uC18C\uBA78\uC2DC\uD0A4\uACE0
+    \uADF8\uB9CC\uD07C \uC810\uD654 \uCE74\uB4DC\uB97C \uC0DD\uC131\uD569\uB2C8\uB2E4."
+  elementType: 1
+  RemoveProperty: {fileID: 11400000, guid: 6331f613778607543b91cc36fe6de2e1, type: 2}
+  CreateProperty: {fileID: 11400000, guid: 366fefe3f0923434590d8f8430334b5d, type: 2}

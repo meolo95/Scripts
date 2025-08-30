@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b50d8b1b2bed7274ab55a4c867413c71, type: 3}
+  m_Name: MoveUpOrDown
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uC2DC\uC804\uC790\uC758 \uC778\uC811 \uC704, \uC544\uB798\uC911
+    \uD55C \uCE78\uC73C\uB85C \uC774\uB3D9\uD569\uB2C8\uB2E4."
+  elementType: 1

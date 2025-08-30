@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf957bec66fd8874e8d16b3105336c5a, type: 3}
+  m_Name: CreateRandomDUToDeck
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 0}
+  Description: 
+  elementType: 0
+  getType: 6
+  getTo: 1
+  option: 0
+  isDuringBattle: 0
+  isSet: 0
+  addCost: 0
+  enforceInput: 0
+  so: {fileID: 11400000, guid: c931226e88d3b0c4eb526734ea9d10ea, type: 2}
+  createCost: 0
+  tierNumber: 0
+  cardType: 0
+  property: {fileID: 0}
+  properties:
+  - {fileID: 11400000, guid: 642af0ad295c96d40a875785958187b3, type: 2}
+  - {fileID: 11400000, guid: 5a8f2c63e6fe54a46bc5c98b624f3c92, type: 2}
+  - {fileID: 11400000, guid: 56bb42fa77b4fb64bb81c6f21f2cbc72, type: 2}
+  - {fileID: 11400000, guid: c792b891ce23dbd449fb3bab4be8de5d, type: 2}
+  - {fileID: 11400000, guid: 50efc4c119c31574898ae030970ff048, type: 2}
+  - {fileID: 11400000, guid: ec02d712c6e8618488615be03404af45, type: 2}
+  - {fileID: 11400000, guid: b7e86f1cc33189f419e4db1ccfcda85b, type: 2}
+  - {fileID: 11400000, guid: dc034ac19b53f49478f59fa8f86ddd1a, type: 2}
+  - {fileID: 11400000, guid: 23fd7442851b3dd43b911c7d712e2838, type: 2}
+  - {fileID: 11400000, guid: dbfa88da39feff344836977e25341ad2, type: 2}
+  - {fileID: 11400000, guid: 53844d4f0608c7c449df6e040e61696b, type: 2}

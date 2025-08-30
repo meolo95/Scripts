@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc381c975e700c94e92f95b48bb9dc43, type: 3}
+  m_Name: ShieldMultiple
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: 
+  elementType: 0
+  shieldEffect: {fileID: 11400000, guid: 7a688a2badb436c48b4c6fb964312003, type: 2}

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 0aff320537e516843a4eac7e2eacefdb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Weak: {fileID: 21300000, guid: 4e1ba1751c748a04f84698bbd49fe472, type: 3}
+  - Fatigue: {fileID: 21300000, guid: 139611c7ab920e94cbdacb8f6359a8b5, type: 3}
+  - Poison: {fileID: 21300000, guid: 91f3df190492e9349bf65897721c180e, type: 3}
+  - Strength: {fileID: 21300000, guid: 2edb95fabb622a04eb43ebb7b896acd8, type: 3}
+  - Armor: {fileID: 21300000, guid: ac1f155fef60d4844bf82a0ff44afaa4, type: 3}
+  - Force: {fileID: 21300000, guid: 2d797ab141983514fbc8452b09ef1944, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7eaa95f73e161f548828b2cc86780e1b, type: 3}
+  m_Name: Relic121
+  m_EditorClassIdentifier: 
+  volume: 20
+  Tier: 4
+  relicNumber: 137
+  sprite: {fileID: 21300000, guid: 9b42217e045b4b04e9ce0b6a004deb8d, type: 3}
+  money: 0
+  isEvent: 0
+  tierGem: {fileID: 21300000, guid: 4925e58dbd1bad64b9811dc22e6d8f58, type: 3}
+  addVolume: 0
+  isSign: 0
+  isDublicable: 1
+  isPackable: 1
+  unLock: 3
+  isImprintable: 0
+  GetActive: []
+  BSActive: []
+  MTSActive: []
+  MTEActive: []
+  ETSActive: []
+  ETEActive: []
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  CCActive: []
+  AKActive:
+  - Key: {fileID: 11400000, guid: b71139fc239b1b441af929afdc4000ec, type: 2}
+    Value: 0
+    Third: 0
+  - Key: {fileID: 11400000, guid: 26227f92113895a45b06e0be9a8a5b9a, type: 2}
+    Value: 0
+    Third: 5
+  - Key: {fileID: 11400000, guid: 40665c4d51510b047bcbc48efb5664fe, type: 2}
+    Value: 0
+    Third: 5
+  AHActive: []
+  AHdActive: []
+  HUActive: []
+  MeActive: []

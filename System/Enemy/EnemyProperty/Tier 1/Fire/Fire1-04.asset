@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Fire1-04
+  m_EditorClassIdentifier: 
+  volume: 12
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 3681faa0afd30304abefe4a491a63d34, type: 3}
+    background: {fileID: 21300000, guid: 93279e26fdba41b41a6503b577811acc, type: 3}
+    frontground: {fileID: 21300000, guid: 2fe625301d889594989f707e0cc5b2ed, type: 3}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 20305365cf439334d8d7ca645e14f74d, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-021-Name
+  hp: 33
+  eliteHp: 45
+  dealAmount: -25
+  rate: 1
+  elementtype: 1
+  behavior: {fileID: 11400000, guid: 6a0eec54d78ebf148b5126e668f81bf1, type: 2}
+  protectionValue: 4
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 1
+  tier: 4
+  Value: 31
+  position: 2
+  isBoss: 0
+  description: Enemy-021-Description
+  sound: FireVoice04
+  FirstBuffs:
+  - Key: 49
+    Value: 15
+  EliteBuffs:
+  - Key: 49
+    Value: 20
+  EnemyNumber: 21

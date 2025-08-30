@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Water1-02-1
+  m_EditorClassIdentifier: 
+  volume: 9
+  portrait:
+    baseCharacter: {fileID: 0}
+    background: {fileID: 21300000, guid: ee36e565007459e44b9c5e807f48e994, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 878daa1255459ba4e9a97c94d9fa3316, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-052-Name
+  hp: 8
+  eliteHp: 8
+  dealAmount: -13
+  rate: 1
+  elementtype: 2
+  behavior: {fileID: 11400000, guid: dcc2198a4f6e49746bac6599efbffefc, type: 2}
+  protectionValue: 2
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 2
+  tier: 2
+  Value: 14
+  position: 0
+  isBoss: 0
+  description: Enemy-052-Description
+  sound: FireVoice01
+  FirstBuffs:
+  - Key: 72
+    Value: 1
+  EliteBuffs:
+  - Key: 72
+    Value: 1
+  - Key: 5
+    Value: 4
+  EnemyNumber: 52

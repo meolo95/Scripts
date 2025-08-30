@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: Piercing
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 108
+  thisBuff: 106
+  active: {fileID: 0}
+  newBuff: 106
+  description:
+    header: Buff-108-Name
+    description: Buff-108-Description
+  sprite: {fileID: 21300000, guid: de2a6ffc4c03ff845bdab718ef783ced, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive: []
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive:
+  - Key: {fileID: 11400000, guid: f1ff1fb02137176449ec0b6e9a678e8d, type: 2}
+    Value: 0
+  HSActive: []

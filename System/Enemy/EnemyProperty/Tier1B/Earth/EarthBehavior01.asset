@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bde536ef054aa4429ff6b0675afe6fc, type: 3}
+  m_Name: EarthBehavior01
+  m_EditorClassIdentifier: 
+  state: 1
+  attributeCode: Earth
+  code: 01
+  CurrentTarget: {fileID: 0}
+  CurrentLine: []
+  AttackActives:
+  - actives:
+      Key:
+      - Key: {fileID: 11400000, guid: ee7ae31f797ddb94abab0b70fa932973, type: 2}
+        Value: 7
+      Value: 7
+      Third: 7
+    combat: 0
+    NextState: 1
+    type: 0
+    Limit: []
+  ShieldActives:
+    actives:
+      Key:
+      - Key: {fileID: 11400000, guid: ee7c345aaf02e964ab35edc549779435, type: 2}
+        Value: 14
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 3
+    type: 1
+    Limit: []
+  CurseActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  BlessActives:
+    actives:
+      Key:
+      - Key: {fileID: 11400000, guid: 12d16160e51de0b459b28e66954b4e03, type: 2}
+        Value: 3
+      - Key: {fileID: 11400000, guid: 3398286ddb9d7b149abf337e123b387f, type: 2}
+        Value: 4
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  AttackHybridActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 5
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  ShieldHybridActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  MoveActives: []
+  MeleeActives:
+  - actives:
+      Key:
+      - Key: {fileID: 11400000, guid: 03bd25857b5b9b847bce99c4487daaa6, type: 2}
+        Value: 9
+      Value: 7
+      Third: 8
+    combat: 1
+    NextState: 0
+    type: 1
+    Limit:
+    - {fileID: 11400000, guid: d679c4e690953aa4cb965fdf29849efa, type: 2}
+  CurrentActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  IsAfterBehavior: 0
+  movingType: {fileID: 11400000, guid: a032186c2cea1f1479e04a4dda598b26, type: 2}
+  nextCell: {fileID: 0}
+  isCertainMelee: 0
+  actDescription:
+    Description: []
+    activePair: []

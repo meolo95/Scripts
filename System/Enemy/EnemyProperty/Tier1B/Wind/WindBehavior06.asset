@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bde536ef054aa4429ff6b0675afe6fc, type: 3}
+  m_Name: WindBehavior06
+  m_EditorClassIdentifier: 
+  state: 2
+  attributeCode: Wind
+  code: 06
+  CurrentTarget: {fileID: 0}
+  CurrentLine: []
+  AttackActives:
+  - actives:
+      Key:
+      - Key: {fileID: 11400000, guid: bc445241f8c137f4c847a4e65cda2a42, type: 2}
+        Value: 11
+      - Key: {fileID: 11400000, guid: bc445241f8c137f4c847a4e65cda2a42, type: 2}
+        Value: 11
+      Value: 6
+      Third: 9
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  - actives:
+      Key:
+      - Key: {fileID: 11400000, guid: b74031d393a911344856270841ba21a2, type: 2}
+        Value: 20
+      Value: 6
+      Third: 9
+    combat: 0
+    NextState: 2
+    type: 0
+    Limit: []
+  ShieldActives:
+    actives:
+      Key: []
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  CurseActives:
+    actives:
+      Key:
+      - Key: {fileID: 11400000, guid: 464d4aa32eb043a4db46c3479ef09a44, type: 2}
+        Value: 5
+      - Key: {fileID: 11400000, guid: fe2a42f28a30bf844b82f372e1f2319a, type: 2}
+        Value: 5
+      - Key: {fileID: 11400000, guid: 82a9028f10569d245984723b751adb37, type: 2}
+        Value: 5
+      - Key: {fileID: 11400000, guid: acf9b17d0f6b1ce4181af3efa31257a4, type: 2}
+        Value: 10
+      Value: 6
+      Third: 7
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  BlessActives:
+    actives:
+      Key:
+      - Key: {fileID: 11400000, guid: 6a16305e7c6f41246b2c6793497de2a1, type: 2}
+        Value: 5
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  AttackHybridActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 5
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  ShieldHybridActives:
+    actives:
+      Key: []
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 0
+    type: 1
+    Limit: []
+  MoveActives: []
+  MeleeActives:
+  - actives:
+      Key:
+      - Key: {fileID: 11400000, guid: b4e71b9c66cfbb44897031d824915af2, type: 2}
+        Value: 20
+      Value: 7
+      Third: 8
+    combat: 0
+    NextState: 2
+    type: 1
+    Limit:
+    - {fileID: 11400000, guid: d679c4e690953aa4cb965fdf29849efa, type: 2}
+  CurrentActives:
+    actives:
+      Key: []
+      Value: 0
+      Third: 0
+    combat: 0
+    NextState: 0
+    type: 0
+    Limit: []
+  IsAfterBehavior: 0
+  movingType: {fileID: 11400000, guid: 80bde1670a3a6ca4189db030f8511dc0, type: 2}
+  nextCell: {fileID: 0}
+  isCertainMelee: 0
+  actDescription:
+    Description: []
+    activePair: []

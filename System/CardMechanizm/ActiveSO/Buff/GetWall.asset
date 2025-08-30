@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53cec7f1bbf23924996c0f8d93164d8e, type: 3}
+  m_Name: GetWall
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uBD88\uAD74\uC744 \uC5BB\uC2B5\uB2C8\uB2E4."
+  elementType: 1
+  isMinus: 0
+  buff: 50

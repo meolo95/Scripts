@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Lightning1-10
+  m_EditorClassIdentifier: 
+  volume: 100
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 9fc1e076fa027bd40a62437e34f0330c, type: 3}
+    background: {fileID: 21300000, guid: 74a581f6512a9f94d9c64be7fc31cf62, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 4c388df507a61804ebfe4bdb4deedc5e, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-065-Name
+  hp: 950
+  eliteHp: 1235
+  dealAmount: -106
+  rate: 1
+  elementtype: 5
+  behavior: {fileID: 11400000, guid: 57b3b0279b0f605448166396a574d72c, type: 2}
+  protectionValue: 100
+  isCatchable: 1
+  isTutorial: 0
+  condition:
+    minimumFieldNumber: 0
+  tier: 10
+  Value: 250
+  position: 0
+  isBoss: 0
+  description: Enemy-065-Description
+  sound: FireVoice09
+  FirstBuffs:
+  - Key: 101
+    Value: 1
+  EliteBuffs:
+  - Key: 101
+    Value: 1
+  EnemyNumber: 65

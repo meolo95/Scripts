@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: StengthCreateStrength
+  m_EditorClassIdentifier: 
+  volume: 7
+  tier: 4
+  cardNumber: 254
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 0
+  cardType: 2
+  cardElemental: 0
+  propertyType: 0
+  cost: 0
+  sprite: {fileID: 21300000, guid: 02fb49ce2dcd3354d895c32923b3dbdd, type: 3}
+  money: 20
+  unLock: 4
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: d3ba449fd59a6fb47829535e46496c76, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: d3ba449fd59a6fb47829535e46496c76, type: 3}
+  TierJem: {fileID: 21300000, guid: 4925e58dbd1bad64b9811dc22e6d8f58, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: e8f0a6a14401a4f4b95457663ed3ede4, type: 2}
+      Value: 2
+    - Key: {fileID: 11400000, guid: 5271060da6fdcb641834b0883a25b6fb, type: 2}
+      Value: 1
+    - Key: {fileID: 11400000, guid: e98d0625b44b2e048bf98f8947477a51, type: 2}
+      Value: 1
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: e8f0a6a14401a4f4b95457663ed3ede4, type: 2}
+      Value: 3
+    - Key: {fileID: 11400000, guid: 5271060da6fdcb641834b0883a25b6fb, type: 2}
+      Value: 2
+    - Key: {fileID: 11400000, guid: 79053ff4f12b2db47b5dc0afae4d9263, type: 2}
+      Value: 1
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 0

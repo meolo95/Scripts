@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Boss1-02
+  m_EditorClassIdentifier: 
+  volume: 999
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 192862bed4e58d9479ba50e3d320ee5d, type: 3}
+    background: {fileID: 21300000, guid: 630563e79ccd9cc4482353f81b5de2a7, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: e576ded7110518f40a8e08d055cad6ef, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: BossEnemy-002-Name
+  hp: 250
+  eliteHp: 250
+  dealAmount: 0
+  rate: 0
+  elementtype: 3
+  behavior: {fileID: 11400000, guid: db1f210884da1154c94aa0f6e51d97c1, type: 2}
+  protectionValue: 100
+  isCatchable: 0
+  isTutorial: 0
+  condition:
+    minimumFieldNumber: 0
+  tier: 10
+  Value: 0
+  position: 1
+  isBoss: 1
+  description: BossEnemy-002-Description
+  sound: BossVoice02
+  FirstBuffs:
+  - Key: 78
+    Value: 15
+  EliteBuffs:
+  - Key: 78
+    Value: 15
+  EnemyNumber: 4

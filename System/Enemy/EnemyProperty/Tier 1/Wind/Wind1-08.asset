@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Wind1-08
+  m_EditorClassIdentifier: 
+  volume: 70
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 1adc92efd9f0f6a4faa174804ec503fa, type: 3}
+    background: {fileID: 21300000, guid: a1c8cff9787b8f4499dbbd713faab80b, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 63003bdbc0265c24a8d35d5e5fd4434d, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-046-Name
+  hp: 90
+  eliteHp: 120
+  dealAmount: -75
+  rate: 1
+  elementtype: 4
+  behavior: {fileID: 11400000, guid: 4a6b1371373025648b9f7aa68c58373a, type: 2}
+  protectionValue: 8
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 8
+  Value: 105
+  position: 2
+  isBoss: 0
+  description: Enemy-046-Description
+  sound: WindVoice08
+  FirstBuffs:
+  - Key: 46
+    Value: 3
+  - Key: 10
+    Value: 1
+  - Key: 64
+    Value: 10
+  EliteBuffs:
+  - Key: 46
+    Value: 4
+  - Key: 10
+    Value: 2
+  - Key: 64
+    Value: 20
+  EnemyNumber: 46

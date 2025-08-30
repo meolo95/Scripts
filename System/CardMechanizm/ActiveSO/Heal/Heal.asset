@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb2029784e772444eb83e2662fe5b66f, type: 3}
+  m_Name: Heal
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: 36d25f1aeb359604d9d95a899be3e9b7, type: 2}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uB300\uC0C1\uC744 {n}\uB9CC\uD07C \uD68C\uBCF5\uC2DC\uD0B5\uB2C8\uB2E4."
+  elementType: 1
+  CorruptionEffect: {fileID: 11400000, guid: 6dca381c6db5a1a41a02c626aa8f3e05, type: 2}

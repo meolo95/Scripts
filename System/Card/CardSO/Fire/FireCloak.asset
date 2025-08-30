@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: FireCloak
+  m_EditorClassIdentifier: 
+  volume: 5
+  tier: 2
+  cardNumber: 20
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 0
+  cardType: 0
+  cardElemental: 1
+  propertyType: 0
+  cost: 1
+  sprite: {fileID: 21300000, guid: 47aef254c6343b74eb8b7a87012a6014, type: 3}
+  money: 10
+  unLock: 2
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  TierJem: {fileID: 21300000, guid: e826ac0f8e98473409a94678f13549e4, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 1a8e813ef55d4ff43a0cb4b00b5ef8a7, type: 2}
+      Value: 5
+    - Key: {fileID: 11400000, guid: 7d28b440dc977e646997963e3e079f40, type: 2}
+      Value: 8
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 1a8e813ef55d4ff43a0cb4b00b5ef8a7, type: 2}
+      Value: 8
+    - Key: {fileID: 11400000, guid: 7d28b440dc977e646997963e3e079f40, type: 2}
+      Value: 12
+    costMinus: 1
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 1

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f817a404a996a0d4cae8cc9ad34a2b68, type: 3}
+  m_Name: ValueTable0
+  m_EditorClassIdentifier: 
+  FloorValue:
+  - value: 140000001f0000002a0000003d00000071000000
+  - value: 5400000062000000740000009500000012010000
+  - value: d700000002010000460100008f01000019030000
+  - value: 040100002c010000900100002602000020030000

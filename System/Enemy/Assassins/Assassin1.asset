@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Assassin1
+  m_EditorClassIdentifier: 
+  volume: 0
+  name: Assassin1
+  hp: 15
+  dealAmount: -9999
+  upkeep: -9999
+  rate: 0
+  elementtype: 0
+  behavior: {fileID: 11400000, guid: d57d76335a4ffb84fa14adc5072ac5e7, type: 2}
+  EnemyNumber: 5
+  sprite: {fileID: 21300000, guid: 77479fb7e90ac4949abf7e0dd6be2a66, type: 3}

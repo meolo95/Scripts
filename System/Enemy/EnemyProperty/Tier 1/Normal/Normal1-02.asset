@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Normal1-02
+  m_EditorClassIdentifier: 
+  volume: 8
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 7c26d548c32d67e48a13390e64bfa145, type: 3}
+    background: {fileID: 21300000, guid: 73b0aadcd020ceb4fa8583a19775a145, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 0}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-006-Name
+  hp: 39
+  eliteHp: 48
+  dealAmount: -22
+  rate: 1
+  elementtype: 0
+  behavior: {fileID: 11400000, guid: b753f241a643cf546b8d9a1313a5a679, type: 2}
+  protectionValue: 100
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 2
+  Value: 20
+  position: 1
+  isBoss: 0
+  description: Enemy-006-Description
+  sound: NormalVoice02
+  FirstBuffs:
+  - Key: 42
+    Value: 1
+  - Key: 45
+    Value: 3
+  EliteBuffs:
+  - Key: 42
+    Value: 2
+  - Key: 45
+    Value: 6
+  - Key: 5
+    Value: 2
+  EnemyNumber: 6

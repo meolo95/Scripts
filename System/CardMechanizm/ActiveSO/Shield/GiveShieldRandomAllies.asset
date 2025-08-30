@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1218562e6061ca24ab17f8b9b656a565, type: 3}
+  m_Name: GiveShieldRandomAllies
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uBB34\uC791\uC704 \uC544\uAD70\uC5D0\uAC8C {n}\uB9CC\uD07C \uBC29\uC5B4\uB3C4\uB97C
+    \uC90D\uB2C8\uB2E4."
+  elementType: 0
+  shieldEffect: {fileID: 11400000, guid: 7a688a2badb436c48b4c6fb964312003, type: 2}

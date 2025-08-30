@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: MoveToPointFire(2)
+  m_EditorClassIdentifier: 
+  volume: 8
+  tier: 5
+  cardNumber: 121
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 2
+  cardType: 0
+  cardElemental: 1
+  propertyType: 0
+  cost: 1
+  sprite: {fileID: 21300000, guid: 8381052e699a62f41999a80ec7e90628, type: 3}
+  money: 25
+  unLock: 2
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  TierJem: {fileID: 21300000, guid: ce39b13a754e4ec4f935be60fd91de58, type: 3}
+  CardTarget: 2
+  isCurse: 0
+  isRanged: 1
+  range: {fileID: 11400000, guid: 5f3eb5cc91547d842af8215672e23c49, type: 2}
+  Limit:
+  - {fileID: 11400000, guid: 5f3eb5cc91547d842af8215672e23c49, type: 2}
+  - {fileID: 11400000, guid: 91bc6c8e807ed0f4999b03cc80267f8b, type: 2}
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 7b5aee9b18de33344916c764e33f859f, type: 2}
+      Value: 1
+    - Key: {fileID: 11400000, guid: de1225288a491e74fa207f1d6745c090, type: 2}
+      Value: 1
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 7b5aee9b18de33344916c764e33f859f, type: 2}
+      Value: 1
+    - Key: {fileID: 11400000, guid: de1225288a491e74fa207f1d6745c090, type: 2}
+      Value: 2
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 1

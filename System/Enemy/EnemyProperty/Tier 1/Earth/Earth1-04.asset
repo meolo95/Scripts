@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Earth1-04
+  m_EditorClassIdentifier: 
+  volume: 13
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 589acfd3248fbc441b295f645589cb8f, type: 3}
+    background: {fileID: 21300000, guid: 9d47b67c15356a444954dd22af3531cd, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 4f760da691dfd9a4e938dae8d6e46ed0, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-025-Name
+  hp: 48
+  eliteHp: 62
+  dealAmount: -28
+  rate: 1
+  elementtype: 3
+  behavior: {fileID: 11400000, guid: e36db043dd5c609459a24539b8e2f06a, type: 2}
+  protectionValue: 67
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 4
+  Value: 39
+  position: 1
+  isBoss: 0
+  description: Enemy-025-Description
+  sound: EarthVoice04
+  FirstBuffs:
+  - Key: 45
+    Value: 5
+  - Key: 55
+    Value: 30
+  EliteBuffs:
+  - Key: 45
+    Value: 5
+  - Key: 55
+    Value: 60
+  EnemyNumber: 25

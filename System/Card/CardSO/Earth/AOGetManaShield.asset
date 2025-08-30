@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: AOGetManaShield
+  m_EditorClassIdentifier: 
+  volume: 7
+  tier: 4
+  cardNumber: 171
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 1
+  cardType: 0
+  cardElemental: 3
+  propertyType: 0
+  cost: 0
+  sprite: {fileID: 21300000, guid: 9d2860630296e2a4c95c267ed68ebca7, type: 3}
+  money: 20
+  unLock: 4
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: -1
+  CardBackGround: {fileID: 21300000, guid: 2e049090c1754154faac48af932ba9e1, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: 2e049090c1754154faac48af932ba9e1, type: 3}
+  TierJem: {fileID: 21300000, guid: 4925e58dbd1bad64b9811dc22e6d8f58, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 11400000, guid: c15771d9f99059942a1961483de62083, type: 2}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 1
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 5271060da6fdcb641834b0883a25b6fb, type: 2}
+      Value: 3
+    - Key: {fileID: 11400000, guid: ee7c345aaf02e964ab35edc549779435, type: 2}
+      Value: 15
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 5271060da6fdcb641834b0883a25b6fb, type: 2}
+      Value: 5
+    - Key: {fileID: 11400000, guid: ee7c345aaf02e964ab35edc549779435, type: 2}
+      Value: 20
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 0

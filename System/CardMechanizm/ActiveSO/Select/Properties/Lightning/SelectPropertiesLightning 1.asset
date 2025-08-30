@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d17d041f28d15b4a9bd502203ba06fd, type: 3}
+  m_Name: SelectPropertiesLightning 1
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uC804\uAE30 \uC18D\uC131 \uD30C\uC6CC \uCE74\uB4DC\uB97C \uBC1C\uACAC\uD569\uB2C8\uB2E4."
+  elementType: 1
+  cardLength: 3
+  properties:
+  - {fileID: 11400000, guid: 85dcb74cfd979c04ebd64060e483c5e5, type: 2}
+  - {fileID: 11400000, guid: 0436fde42de7c244aa86fba0e19eb7de, type: 2}
+  - {fileID: 11400000, guid: 121887e8073bea74e8d2e3963e5e350c, type: 2}
+  - {fileID: 11400000, guid: 01646a81b7974884ba041f7f9ea87b5d, type: 2}
+  - {fileID: 11400000, guid: 3a72283a1ad48f243bfb0f76a912c2c9, type: 2}

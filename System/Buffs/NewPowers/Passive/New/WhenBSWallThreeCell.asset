@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: WhenBSWallThreeCell
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 91
+  thisBuff: 88
+  active: {fileID: 0}
+  newBuff: 88
+  description:
+    header: Buff-091-Name
+    description: Buff-091-Description
+  sprite: {fileID: 21300000, guid: 036917a3a35142a498c7b26e2c698dc7, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive:
+  - Key: {fileID: 11400000, guid: 4225347701dbb6741b74adced656324e, type: 2}
+    Value: 0
+  MTSActive: []
+  MTEActive: []
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

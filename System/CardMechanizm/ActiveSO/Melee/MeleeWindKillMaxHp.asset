@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad37647bfed9c234a9d6aca764a8f4b4, type: 3}
+  m_Name: MeleeWindKillMaxHp
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: 2d8776e849f955c4599a1ab616f8f891, type: 2}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: 
+  elementType: 4
+  IsMeleeTarget: 1
+  isPiercing: 0
+  addNumber: 4

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed48bbfb51d52c4ca4f822c2b56a98a, type: 3}
+  m_Name: Event01-0
+  m_EditorClassIdentifier: 
+  code: Event01-0
+  phase: 01010101
+  disposable: 0
+  Sprite: {fileID: 21300000, guid: 829bdbfaeec000046b5577f46ea16924, type: 3}
+  imageChange: 0
+  isUsingImage: 1
+  EventNumber: 1
+  ButtonSprite:
+  - {fileID: 21300000, guid: c59a30a522a53f049bb723d9ef3980a5, type: 3}
+  - {fileID: 21300000, guid: 292c99160bd78944999223dd39a32aa1, type: 3}
+  - {fileID: 21300000, guid: 9d66ab8b47b29ae49a7c06fce2083ae3, type: 3}
+  - {fileID: 21300000, guid: 11053036dda324b4992ba32df90c11f1, type: 3}
+  Condition:
+  - Key: {fileID: 11400000, guid: 5e527fcd86ae2a84ba951f23403e027b, type: 2}
+    Value: 21
+  OpeningEvent:
+  - Key: {fileID: 11400000, guid: b22d7dbb7a3f7ef4a9f58414650af0ed, type: 2}
+    Value: 0
+  Events1:
+  - Key: {fileID: 11400000, guid: 894d8d3b87a5f8e458cae157608c3b20, type: 2}
+    Value: -20
+  - Key: {fileID: 11400000, guid: 6fb8ae50acb96a542b381567cf902a5f, type: 2}
+    Value: 1
+  - Key: {fileID: 11400000, guid: 5480d894f3630d7419723af70abcc957, type: 2}
+    Value: 0
+  Events2:
+  - Key: {fileID: 11400000, guid: 8b8a05b1cb234df4fb6674e2b0d5b851, type: 2}
+    Value: -150
+  - Key: {fileID: 11400000, guid: de027405bffb32244a2fb05da8d72ff1, type: 2}
+    Value: 2
+  Events3:
+  - Key: {fileID: 11400000, guid: 21160ae0851ec574c97c4f2cc0911408, type: 2}
+    Value: 1
+  - Key: {fileID: 11400000, guid: 8b3a625e025dd7a40b33f60e3d130560, type: 2}
+    Value: 1
+  - Key: {fileID: 11400000, guid: aa2ef355812372949a836eb2234041d2, type: 2}
+    Value: 1
+  Events4: []
+  NextEvents:
+  - {fileID: 11400000, guid: f8877785049e92544b3f7bbfbc2f8fd2, type: 2}
+  - {fileID: 11400000, guid: f8877785049e92544b3f7bbfbc2f8fd2, type: 2}
+  - {fileID: 11400000, guid: f8877785049e92544b3f7bbfbc2f8fd2, type: 2}
+  FalseEvents: []

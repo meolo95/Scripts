@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Water1-10
+  m_EditorClassIdentifier: 
+  volume: 99
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: ca2c775ef00962f4abaa8d8d93e1c952, type: 3}
+    background: {fileID: 21300000, guid: 626e044777ca8644fb15076d5df2f0a7, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: cb9044238fc262642911254e09ff79a8, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-064-Name
+  hp: 475
+  eliteHp: 617
+  dealAmount: -100
+  rate: 1
+  elementtype: 2
+  behavior: {fileID: 11400000, guid: 33a25d091a5a706468e4305693f970c2, type: 2}
+  protectionValue: 9
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 10
+  Value: 240
+  position: 1
+  isBoss: 0
+  description: Enemy-064-Description
+  sound: NormalVoice10
+  FirstBuffs:
+  - Key: 107
+    Value: 1
+  EliteBuffs:
+  - Key: 107
+    Value: 1
+  EnemyNumber: 64

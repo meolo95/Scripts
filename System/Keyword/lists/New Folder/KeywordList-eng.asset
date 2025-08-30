@@ -1,0 +1,740 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 489a001f7bd30be4bbe381b28b371126, type: 3}
+  m_Name: KeywordList-eng
+  m_EditorClassIdentifier: 
+  keywords:
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Cast on Draw
+    content: When this card is drawn, Cast immediately.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Melee Attack
+    content: Cast on the enemy in front. If the enemy is defeated during the cast,
+      the effect continues to the next enemy.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Assassinate
+    content: Cast on an enemy in the backline. If the enemy is defeated during the
+      cast, the effect continues to the next enemy.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Targeting
+    content: Select a target to cast.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 0de654329869f2d4f80d9fedbcbf1624, type: 3}
+    frontNumber: 
+    header: Vulnerable
+    content: Take 50% more damage from melee attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: c3cfcf04187cd7e42ae94e117370ea83, type: 3}
+    frontNumber: 
+    header: Weaken
+    content: Melee attack damage is reduced by 25%.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: bcf75bd13b53c3e40a321897feaaa5ba, type: 3}
+    frontNumber: 
+    header: Arcane
+    content: Increase damage by ranged attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: ea90d8d8a5d7b9c4d9d46dbc95e7e77e, type: 3}
+    frontNumber: 
+    header: Strength
+    content: Increase damage by melee attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 02b665b379abffc48a153085247ede99, type: 3}
+    frontNumber: 
+    header: Sturdy
+    content: Increase armor gained from all sources.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: fe35f5a136dcc8e41946b279b688ccbe, type: 3}
+    frontNumber: 
+    header: Blessing of Decay
+    content: All healing you cast give Decay instead.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: bc0a85f05b4f157489defac6cde5b30b, type: 3}
+    frontNumber: 
+    header: Spirit Form
+    content: Immune to burn effects.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: d94b5e1424c9bfc42bccc262930f0d07, type: 3}
+    frontNumber: 
+    header: Frozen
+    content: Take damage when moving.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 7a966ab9b8e84d24f8ca5c652ce7a6b2, type: 3}
+    frontNumber: 
+    header: Shock
+    content: Ranged attack damage is reduced by 25%.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 49a533bb873deca41acfc3c1f17412a5, type: 3}
+    frontNumber: 
+    header: Wet
+    content: Take 1% additional damage per stack from all attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 2106735cf6575c14ea287b5269f588d9, type: 3}
+    frontNumber: 
+    header: Burn
+    content: At the end of the turn, Take armor-ignoring damage equal to the number
+      of stacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: b4e67df3d5806fa4fa7030958159b656, type: 3}
+    frontNumber: 
+    header: Decay
+    content: At the start of the turn, Take armor-ignoring damage equal to the number
+      of stacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: c4675524a14da9a47981bcc982c7c6e2, type: 3}
+    frontNumber: 
+    header: Scar
+    content: Take additional damage per stack when attacked.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 54dcc7bbc2f6c0340bdc58423d99ec98, type: 3}
+    frontNumber: 
+    header: Conversion
+    content: Give armor for a random ally when you draw a card.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 25bd022818700264b914fd1df9a1ba3d, type: 3}
+    frontNumber: 
+    header: Efficiency
+    content: Gain armor whenever you draw a card.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: ed159afb0d810394da553b77777b31be, type: 3}
+    frontNumber: 
+    header: Incinerate
+    content: Gain Burn when a card is consumed.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 5903e530b5425a74b8ad7fe4b58b9cb7, type: 3}
+    frontNumber: 
+    header: Arson
+    content: Give Burn to all enemies when a card is consumed.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 501b25f890a9524458f125ce55784a02, type: 3}
+    frontNumber: 
+    header: Ashen
+    content: Draw a card each time card is consumed.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: ac22beb167e09354486f7c86091ff5a2, type: 3}
+    frontNumber: 
+    header: Strategic Sacrifice
+    content: Gain armor when a card is consumed.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: c223340d2e962dd48aad46ecaed19d2f, type: 3}
+    frontNumber: 
+    header: Blessing of Flame
+    content: When using a fire card, consume it and generate a random fire card into
+      your hand.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 5d3d6a21b18001841a717aa3348d4a6a, type: 3}
+    frontNumber: 
+    header: Flame Cloak
+    content: Give Burn on the attacker when hit.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: a756a61847364704d94a5218ff142556, type: 3}
+    frontNumber: 
+    header: Thorns
+    content: Deal Earth damage to the attacker when hit by a melee attack.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: f226a9eb3cfb6324c9e866b8a66bd99b, type: 3}
+    frontNumber: 
+    header: Hardening
+    content: Gain armor when hit.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: d3ad4d820183a6746b53bf70d735feb5, type: 3}
+    frontNumber: 
+    header: Altruism
+    content: Give armor to a random ally when hit by a melee attack.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 84c740046b602ad478ea36fd9f54f0b9, type: 3}
+    frontNumber: 
+    header: Agility
+    content: Draw a card when moving.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 173490f20b72196458dbcbeb8b86e0a4, type: 3}
+    frontNumber: 
+    header: Integrity
+    content: Gain armor when moving.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 36ba2137582ac7044b432eeea24f6f89, type: 3}
+    frontNumber: 
+    header: Windpath
+    content: Generate a Wind Blade card when moving.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 38af7272757a747409a1ef6f470b8390, type: 3}
+    frontNumber: 
+    header: Blessing of Wind
+    content: Generate a Wind Blade card when discarding a card.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 60fffc1586bfe9b4f9648ab3289d98ca, type: 3}
+    frontNumber: 
+    header: Afterglow
+    content: Gain armor each time a card is played.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: df0fdcec9db20ab409dd2f24ec6191be, type: 3}
+    frontNumber: 
+    header: Trace
+    content: Take Wind damage when a card is played.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 63016c6d2da663044a89decdc2045d10, type: 3}
+    frontNumber: 
+    header: Meditation
+    content: Gain Arcane at the end of the target's turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 56171240fe6f10c4e90e342d3ed88cc7, type: 3}
+    frontNumber: 
+    header: Overvoltage
+    content: Deal Lightning damage to a random enemy at the end of turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: ddb5a84ab7381f64b992371e30dd449f, type: 3}
+    frontNumber: 
+    header: Overflow
+    content: Draw extra cards at the start of turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: e1054e3f258e8084d99d2080ac29fd89, type: 3}
+    frontNumber: 
+    header: Blessing of Earth
+    content: Gain Sturdy at the start of turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 00ae8dc1ec7ce864d87462f0a7aaf81c, type: 3}
+    frontNumber: 
+    header: Accumulation
+    content: At the start of your next turn, gain mana equal to the number of stacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 720dbfde653b8474284c2abc50dbf380, type: 3}
+    frontNumber: 
+    header: Charge
+    content: Gain mana at the start of turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 8db1d9ce6bfc54842a8d22193847f046, type: 3}
+    frontNumber: 
+    header: Remnant
+    content: Gain armor equal to stacks at the start of your next turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 119af44e13119e140b220911f733f1ff, type: 3}
+    frontNumber: 
+    header: Overload
+    content: Lose Arcane at the end of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4ab6346765aee504b8e1b3c21f578f5b, type: 3}
+    frontNumber: 
+    header: Storm
+    content: Each time you use a targeting card, deal 5 Wind damage to the target
+      per stack.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Field
+    content: Activates its effect at the end of Caster's turn and lasts until the
+      battle ends.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Discover
+    content: Choose 1 card to add to your hand.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Extinct
+    content: This card is removed until end of battle when cast.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: f23b438ad40f35d40bf54521f14bcb94, type: 3}
+    frontNumber: 
+    header: Encouragement
+    content: At the end of each turn, Give armor to two front-adjacent allies.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 8381595ae8ab053478676560a836ccfa, type: 3}
+    frontNumber: 
+    header: Conduction
+    content: At the start of each turn, Give Arcane to all adjacent allies.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: dd305908faceb024c92aaf2cbfbdaf9d, type: 3}
+    frontNumber: 
+    header: Regeneration
+    content: Restore HP at the start of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 0b0770c0165f5da4cba2a4c433cc1a54, type: 3}
+    frontNumber: 
+    header: Rage
+    content: Gain Strength when damaged by an enemy.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: a2ef2d27d4071f84686c037085c85ddb, type: 3}
+    frontNumber: 
+    header: Dodge
+    content: When hit, move to one of the two back diagonal tiles.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 39cf93ef35cef884789c30a5b25cd553, type: 3}
+    frontNumber: 
+    header: Weaving
+    content: When hit, move to one of the vertical adjacent tiles.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 3d1db6fa26dcecf4987d212428b46719, type: 3}
+    frontNumber: 
+    header: Taunt
+    content: Allies behind this unit cannot be targeted by designated effects. Cancel
+      if already targeted.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 937e241840f73ff4b9a213b4f11b5232, type: 3}
+    frontNumber: 
+    header: Stealth
+    content: Cannot be targeted by designated enemy effects. Cancel if already targeted.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 08b32a6cf0d58ca43ae1ec938f649f0c, type: 3}
+    frontNumber: 
+    header: Destruction
+    content: Lose HP whenever a card is used.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 6210e21512b75da4785ea02b614ec752, type: 3}
+    frontNumber: 
+    header: Shell
+    content: Gain armor the next time you are hit.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 2beed369bffe0634e90d1de32fa37f80, type: 3}
+    frontNumber: 
+    header: Absorption
+    content: Gain Arcane whenever anyone dies.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: a05afb11e0fe103459cc1d677e075900, type: 3}
+    frontNumber: 
+    header: Ice Shard
+    content: Deal <sprite=1> damage when the front enemy moves.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 695ad38c9599a4843bf0ab405727d442, type: 3}
+    frontNumber: 
+    header: Ice Tomb
+    content: Give Frozen on the unit that killed this one.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 608a1e955232b854ea42f7ab55aeaab1, type: 3}
+    frontNumber: 
+    header: Frontal Crush
+    content: Reduce Sturdy when the front enemy moves.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 3d5f743502d02ca4598b1c35c2add057, type: 3}
+    frontNumber: 
+    header: Bastion
+    content: Give armor to all allies when this unit is destroyed.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 6cd40ddcfbeefea428264228d6595ba4, type: 3}
+    frontNumber: 
+    header: Ashes
+    content: Give Burn on the unit that destroyed this one.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: a59d8be03cfef4c478f3b88e47999f47, type: 3}
+    frontNumber: 
+    header: Protection
+    content: Gain armor when damaged, stacks decrease on each hit.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 652371ed93d9c5041bcbbe4aa393cf77, type: 3}
+    frontNumber: 
+    header: Jelly
+    content: Give Wet on the unit that destroyed this one.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 01d5eba83753b124fa240dee4b8b4282, type: 3}
+    frontNumber: 
+    header: Explosion
+    content: Deal <sprite=2> damage to the unit that destroyed this one.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4a554ed37b3465c43a9f39fcf7ce0efb, type: 3}
+    frontNumber: 
+    header: Rapid
+    content: Can move again after acting.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 64fffbd35132bdb49bfc02758bddaf14, type: 3}
+    frontNumber: 
+    header: Defensive Stance
+    content: Gain armor at the start of battle.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 81ebdaec5d1fe1243a5f5caa67f8c0cf, type: 3}
+    frontNumber: 
+    header: Counterattack
+    content: Deal damage to the attacker when hit.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: dbac6bd6b40aaea4095529c1bea0d161, type: 3}
+    frontNumber: 
+    header: Precision
+    content: Gain armor after melee attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4454bb374684abb45bfbe8605dccfb1a, type: 3}
+    frontNumber: 
+    header: Indomitable
+    content: Do not lose armor at the end of the turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 9bb1100fac345ab4285cdd1b1d2b07ff, type: 3}
+    frontNumber: 
+    header: Interception
+    content: Deal damage when an enemy moves.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 55a33a549cf919d438401e7f729cdbf0, type: 3}
+    frontNumber: 
+    header: Sprint
+    content: Deal damage to a random enemy when caster moving.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: b95a0200e1fb921418776be73caa472e, type: 3}
+    frontNumber: 
+    header: Vampirism
+    content: Heal when hitting with melee attack.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 15ee53ba1464c384880acca753b3dba6, type: 3}
+    frontNumber: 
+    header: Frontal Blockade
+    content: Reduce Arcane when front enemies move.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4cd66b55b0d4ef94d90a89071853f77a, type: 3}
+    frontNumber: 
+    header: Frontal Pressure
+    content: Reduce Strength when front enemies move.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 608a1e955232b854ea42f7ab55aeaab1, type: 3}
+    frontNumber: 
+    header: Frontal Shatter
+    content: Reduce Sturdy when front enemies move.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 26b7bb5599dac6344a6c81e7653624ac, type: 3}
+    frontNumber: 
+    header: Thornbush
+    content: Give Scar when front enemies move.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 11ba088f8dcc8fa4dbd65e1972b39eba, type: 3}
+    frontNumber: 
+    header: Circulation
+    content: Heal whenever anyone dies.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 27af7eecd7d708240a474155ca35648e, type: 3}
+    frontNumber: 
+    header: Invincibility
+    content: Negate the next attack's damage.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: ca7129e57dcd3d141a78f2d717898845, type: 3}
+    frontNumber: 
+    header: Blur
+    content: Take only 1 damage from any hit.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4778e306a9210e443ae4e3b7b4b91ec8, type: 3}
+    frontNumber: 
+    header: Calm
+    content: Gain Arcane each time you take damage.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 73ddca65412a48f449b704a4d26c8b50, type: 3}
+    frontNumber: 
+    header: Vigor
+    content: Reduce Arcane and Strength of all enemy units at end of turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 6244daa777811ef4d980bb748fc3f09e, type: 3}
+    frontNumber: 
+    header: Intimidation
+    content: Reduce Sturdy of all enemy units at end of turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: fb45d937789cb044e90668471162e3e3, type: 3}
+    frontNumber: 
+    header: Motivation
+    content: When this unit is destroyed, all allies gain Strength and Arcane.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4c1ee89666d6828409d1440ecaf8813b, type: 3}
+    frontNumber: 
+    header: Contempt
+    content: Negate damage under a stack.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 593c11ae0ec0d394e8e1e82e9a6c538f, type: 3}
+    frontNumber: 
+    header: Depletion
+    content: Cannot recover HP.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 3359135b01ef3954693a2bbdaac19334, type: 3}
+    frontNumber: 
+    header: Acceleration
+    content: Doubles healing efficiency.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4ab3a0c3842f7ab4c8ec66d68993330f, type: 3}
+    frontNumber: 
+    header: Physical Resistance
+    content: Take half damage from backline enemy attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 03f24899a2ac8eb4daff20ac433c2bb2, type: 3}
+    frontNumber: 
+    header: Magic Resistance
+    content: Take reduced damage from all elemental attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 95b8ca1fdcc13234b828630cc43a75bb, type: 3}
+    frontNumber: 
+    header: Flame Wings
+    content: Give Burn on all enemies at the end of the turn. Gain stacks each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: e4cb638ec4b4b80438d3a5e303a2a5dc, type: 3}
+    frontNumber: 
+    header: Skywing
+    content: Give Scar on all enemies at the end of the turn. Gain stacks each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: dd7522bf0eeceec4b8b5854e09632ffb, type: 3}
+    frontNumber: 
+    header: Frostwing
+    content: Give Frozen on all enemies at the end of the turn. Gain stacks each
+      turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 0128218ab4ba56d4a9e3a19f77518ab2, type: 3}
+    frontNumber: 
+    header: Rupture
+    content: Take 50% more damage from ranged attacks.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 0}
+    frontNumber: 
+    header: Initiation
+    content: When this card leaves your hand, restores its mana.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 4c31426d1c7149e419655db3be5a7921, type: 3}
+    frontNumber: 
+    header: Surveillance
+    content: Give armor to Caster and all front allies at the end of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 862750f7d0332aa4ea5e5b17300eeb88, type: 3}
+    frontNumber: 
+    header: Rally
+    content: Give armor to Caster and adjacent allies at the end of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 036917a3a35142a498c7b26e2c698dc7, type: 3}
+    frontNumber: 
+    header: Dustproof
+    content: Give armor to Caster and horizontal allies at the end of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 8f1714a29a3fbee4795c7053f8d75e8a, type: 3}
+    frontNumber: 
+    header: Sublimation
+    content: Give Arcane to Caster and front allies at the start of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 9a84a2fe8e2feb24fbdd87aa50e216e3, type: 3}
+    frontNumber: 
+    header: Enhancement
+    content: Give Arcane to allies in the same column at the start of each turn.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 2072bcabfbba3a549a11060736ec4c98, type: 3}
+    frontNumber: 
+    header: Stubborn Command
+    content: Give armor when allies move.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  - frontImage: {fileID: 21300000, guid: 987c1ff734ed52947b885c4571e811c9, type: 3}
+    frontNumber: 
+    header: Flexible Command
+    content: Give Arcane when allies move.
+    backImage: {fileID: 0}
+    backNumber: 
+    bType: 0
+  cards:
+  - header: Ember
+    relatedProperty: {fileID: 11400000, guid: 6331f613778607543b91cc36fe6de2e1, type: 2}
+  - header: Wind Blade
+    relatedProperty: {fileID: 11400000, guid: 34bd6ea231cc5844cb926d8862c4e9db, type: 2}
+  - header: Ignite
+    relatedProperty: {fileID: 11400000, guid: 366fefe3f0923434590d8f8430334b5d, type: 2}
+  - header: Freeze
+    relatedProperty: {fileID: 11400000, guid: 2980e7701ab08f74dbbe04bc072d8e96, type: 2}

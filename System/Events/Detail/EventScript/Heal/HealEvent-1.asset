@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bed48bbfb51d52c4ca4f822c2b56a98a, type: 3}
+  m_Name: HealEvent-1
+  m_EditorClassIdentifier: 
+  code: HealEvent-1
+  phase: 01010101
+  disposable: 1
+  Sprite: {fileID: 21300000, guid: ceb3b05da2473ad42beda4777721c31d, type: 3}
+  imageChange: 1
+  isUsingImage: 0
+  EventNumber: 0
+  ButtonSprite:
+  - {fileID: 21300000, guid: 9d03e49f5d09aed488477b2e0445f702, type: 3}
+  - {fileID: 21300000, guid: 346cc32e65e270e408e1eedcd79a3c00, type: 3}
+  Condition: []
+  OpeningEvent: []
+  Events1:
+  - Key: {fileID: 11400000, guid: 1ae3f8028c8b42846b4c9567f305b5c3, type: 2}
+    Value: 35
+  - Key: {fileID: 11400000, guid: 3868ff3d5cc809041afc5a51dec68e50, type: 2}
+    Value: 0
+  - Key: {fileID: 11400000, guid: 36bf2e14e64393645b5a81a88624ba9e, type: 2}
+    Value: 0
+  Events2:
+  - Key: {fileID: 11400000, guid: a0535a88043d9c347b75548161bf4892, type: 2}
+    Value: -4
+  Events3: []
+  Events4: []
+  NextEvents:
+  - {fileID: 11400000, guid: f3aff6243d259774181dac917f893aab, type: 2}
+  - {fileID: 11400000, guid: 0ccd310da06247c47b09221a53120488, type: 2}
+  FalseEvents: []

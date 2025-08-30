@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: WhenTECleavingMArmor
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 73
+  thisBuff: 74
+  active: {fileID: 0}
+  newBuff: 74
+  description:
+    header: Buff-073-Name
+    description: Buff-073-Description
+  sprite: {fileID: 21300000, guid: 6244daa777811ef4d980bb748fc3f09e, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive:
+  - Key: {fileID: 11400000, guid: bad5a1e97eec0584fbdd47b85c9e33eb, type: 2}
+    Value: 0
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

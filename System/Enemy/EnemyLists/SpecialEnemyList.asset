@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f916b96dbe7fa054d9df9788dd85113c, type: 3}
+  m_Name: SpecialEnemyList
+  m_EditorClassIdentifier: 
+  enemyProperties:
+  - {fileID: 11400000, guid: 6b9c1c3b77f2b1148a6719db65edc13c, type: 2}
+  - {fileID: 11400000, guid: a542fc6e71791ef4ab2f37d815c35191, type: 2}
+  - {fileID: 11400000, guid: fa65fc61d785f01489d284639babe9f2, type: 2}
+  - {fileID: 11400000, guid: 4280c27eb9fe481489bbc002b254ccc1, type: 2}

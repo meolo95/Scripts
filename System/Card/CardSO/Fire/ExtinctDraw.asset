@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: ExtinctDraw
+  m_EditorClassIdentifier: 
+  volume: 5
+  tier: 2
+  cardNumber: 57
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 1
+  cardType: 0
+  cardElemental: 1
+  propertyType: 0
+  cost: 1
+  sprite: {fileID: 21300000, guid: 21faf8dd744778a40ab601bc73ee9a42, type: 3}
+  money: 10
+  unLock: 1
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: -1
+  CardBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  TierJem: {fileID: 21300000, guid: e826ac0f8e98473409a94678f13549e4, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 2
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: ecd94abdf2eff7f46bc42d5d595c5adb, type: 2}
+      Value: 0
+    - Key: {fileID: 11400000, guid: 9eab470ea2e829547a88891592e48e4d, type: 2}
+      Value: 2
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: ecd94abdf2eff7f46bc42d5d595c5adb, type: 2}
+      Value: 0
+    - Key: {fileID: 11400000, guid: 9eab470ea2e829547a88891592e48e4d, type: 2}
+      Value: 3
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 1

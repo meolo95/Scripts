@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9529525a73362914c8ebce04a83da0fb, type: 3}
+  m_Name: ManaDrawByChance
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  activeTargets: {fileID: 0}
+  Description: 
+  elementType: 0
+  actives:
+  - {fileID: 11400000, guid: 9eab470ea2e829547a88891592e48e4d, type: 2}
+  - {fileID: 11400000, guid: 5271060da6fdcb641834b0883a25b6fb, type: 2}

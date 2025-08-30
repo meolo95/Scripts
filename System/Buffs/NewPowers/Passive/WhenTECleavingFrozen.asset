@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: WhenTECleavingFrozen
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 81
+  thisBuff: 83
+  active: {fileID: 0}
+  newBuff: 83
+  description:
+    header: Buff-081-Name
+    description: Buff-081-Description
+  sprite: {fileID: 21300000, guid: dd7522bf0eeceec4b8b5854e09632ffb, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive:
+  - Key: {fileID: 11400000, guid: d12c3da099c33f646b34b7a5db751ae9, type: 2}
+    Value: 0
+  - Key: {fileID: 11400000, guid: 7d660f7934e11e744aeda19144018d69, type: 2}
+    Value: 1
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive: []
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

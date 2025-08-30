@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71805a3f339925e439e186512fb7b4db, type: 3}
+  m_Name: EnemyGroup03 20
+  m_EditorClassIdentifier: 
+  groupID: 106
+  enemyGrids:
+  - enemies:
+    - {fileID: 0}
+    - {fileID: 11400000, guid: 5ebb7ea536eebd841bfaf165b283264a, type: 2}
+    - {fileID: 0}
+  - enemies:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - enemies:
+    - {fileID: 0}
+    - {fileID: 11400000, guid: d519b2958cd987543a6a358f1761b8dc, type: 2}
+    - {fileID: 0}
+  - enemies:
+    - {fileID: 11400000, guid: d519b2958cd987543a6a358f1761b8dc, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 11400000, guid: d519b2958cd987543a6a358f1761b8dc, type: 2}
+  sumValue: 970

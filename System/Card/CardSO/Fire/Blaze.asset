@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f9c78f2532a904481321325c4830f9, type: 3}
+  m_Name: Blaze
+  m_EditorClassIdentifier: 
+  volume: 6
+  tier: 3
+  cardNumber: 21
+  enforce: 0
+  maxEnforce: 1
+  name: Card
+  type: 0
+  cardType: 0
+  cardElemental: 1
+  propertyType: 0
+  cost: 1
+  sprite: {fileID: 21300000, guid: 21a8839d57d71424e98ce83e4df3a666, type: 3}
+  money: 15
+  unLock: 0
+  isPackable: 1
+  isExtiction: 0
+  isTemporary: 0
+  targetActive: 0
+  CardBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  CardUIBackGround: {fileID: 21300000, guid: c876fcd395a415343831106097f793b1, type: 3}
+  TierJem: {fileID: 21300000, guid: 05b3e8e917175724098ac5d771b67188, type: 3}
+  CardTarget: 0
+  isCurse: 0
+  isRanged: 0
+  range: {fileID: 0}
+  Limit: []
+  isAddLimitation: 0
+  additionalLimitSet: []
+  ClickLimit: {fileID: 0}
+  combat: 0
+  DrawActive: 0
+  AbandonActive: 0
+  DevotionActive: 0
+  pairs:
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 4847492e1783da04189f2440b5e78f3e, type: 2}
+      Value: 6
+    - Key: {fileID: 11400000, guid: e4722a9c77bba6043adc469d7b529750, type: 2}
+      Value: 2
+    - Key: {fileID: 11400000, guid: fb56f14638c62994c823e8e636f43d94, type: 2}
+      Value: 0
+    - Key: {fileID: 11400000, guid: de1225288a491e74fa207f1d6745c090, type: 2}
+      Value: 1
+    costMinus: 0
+    volumeMinus: 0
+  - pairSet:
+    - Key: {fileID: 11400000, guid: 4847492e1783da04189f2440b5e78f3e, type: 2}
+      Value: 8
+    - Key: {fileID: 11400000, guid: e4722a9c77bba6043adc469d7b529750, type: 2}
+      Value: 2
+    - Key: {fileID: 11400000, guid: fb56f14638c62994c823e8e636f43d94, type: 2}
+      Value: 0
+    - Key: {fileID: 11400000, guid: de1225288a491e74fa207f1d6745c090, type: 2}
+      Value: 2
+    costMinus: 0
+    volumeMinus: 0
+  isInitiation: 0
+  trueCost: 1

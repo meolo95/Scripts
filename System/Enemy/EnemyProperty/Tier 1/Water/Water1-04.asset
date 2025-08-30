@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Water1-04
+  m_EditorClassIdentifier: 
+  volume: 14
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: b074041d43b53de4aaa6046534f24a9c, type: 3}
+    background: {fileID: 21300000, guid: 805dd5fb0a262e44887bde6600c5eddc, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: c2c57c64fd37ab343a55e9353c171633, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-022-Name
+  hp: 56
+  eliteHp: 76
+  dealAmount: -28
+  rate: 1
+  elementtype: 2
+  behavior: {fileID: 11400000, guid: f0a4261b10a309643b337a30f5cb78df, type: 2}
+  protectionValue: 66
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 4
+  Value: 41
+  position: 1
+  isBoss: 0
+  description: Enemy-022-Description
+  sound: LightningVoice06
+  FirstBuffs:
+  - Key: 59
+    Value: 15
+  - Key: 56
+    Value: 6
+  EliteBuffs:
+  - Key: 59
+    Value: 30
+  - Key: 56
+    Value: 9
+  EnemyNumber: 22

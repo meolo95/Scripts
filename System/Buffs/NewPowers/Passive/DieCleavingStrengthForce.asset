@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85c5f83a8dedc64429cb760a464544f7, type: 3}
+  m_Name: DieCleavingStrengthForce
+  m_EditorClassIdentifier: 
+  effect: {fileID: 0}
+  BuffKey: 75
+  thisBuff: 75
+  active: {fileID: 0}
+  newBuff: 75
+  description:
+    header: Buff-075-Name
+    description: Buff-075-Description
+  sprite: {fileID: 21300000, guid: fb45d937789cb044e90668471162e3e3, type: 3}
+  IsMinus: 0
+  isPossibleToMinus: 0
+  BSActive: []
+  MTSActive: []
+  MTEActive: []
+  AActive: []
+  CPActive: []
+  CDActive: []
+  HActive: []
+  BEActive: []
+  CEActive: []
+  CAActive: []
+  AMActive: []
+  MActive: []
+  KActive: []
+  ADActive: []
+  HRActive: []
+  DActive:
+  - Key: {fileID: 11400000, guid: 0d28462cb584e9749a3b36a77e3b8ec9, type: 2}
+    Value: 0
+  - Key: {fileID: 11400000, guid: 23963f7ed7904f949a906666f2e175fc, type: 2}
+    Value: 0
+  MeActive: []
+  MHActive: []
+  ERTSActive: []
+  ERTEActive: []
+  DSActive: []
+  HSActive: []

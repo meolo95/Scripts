@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: defa05d42d51854468e1f2a01cf9a86a, type: 3}
+  m_Name: MeleeFireBigV
+  m_EditorClassIdentifier: 
+  effect: {fileID: 11400000, guid: 88f146ccd5fc4f747a9cc52464bd5bdf, type: 2}
+  activeTargets: {fileID: 11400000, guid: 3a941160606151d46b669e3130281a92, type: 2}
+  Description: "\uD070V \uC601\uC5ED\uC5D0 {n} \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+  elementType: 1
+  IsMeleeTarget: 1
+  Etype: 1

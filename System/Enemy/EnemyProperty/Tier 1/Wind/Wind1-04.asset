@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Wind1-04
+  m_EditorClassIdentifier: 
+  volume: 15
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 9a9e8956656980545afcce3c2f880912, type: 3}
+    background: {fileID: 21300000, guid: d094fe09230a4fc4c982eb6f960f86f4, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: 09e34c88776e40744ac9d84c4b745a4c, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-023-Name
+  hp: 33
+  eliteHp: 41
+  dealAmount: -32
+  rate: 1
+  elementtype: 4
+  behavior: {fileID: 11400000, guid: 03aecd896b4b23b47a55f8e5417aad43, type: 2}
+  protectionValue: 14
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 2
+  tier: 4
+  Value: 36
+  position: 2
+  isBoss: 0
+  description: Enemy-023-Description
+  sound: WindVoice04
+  FirstBuffs:
+  - Key: 70
+    Value: 22
+  - Key: 46
+    Value: 1
+  - Key: 27
+    Value: 12
+  EliteBuffs:
+  - Key: 70
+    Value: 44
+  - Key: 46
+    Value: 1
+  - Key: 27
+    Value: 12
+  EnemyNumber: 23

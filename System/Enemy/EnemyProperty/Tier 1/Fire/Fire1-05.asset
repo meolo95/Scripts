@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Fire1-05
+  m_EditorClassIdentifier: 
+  volume: 26
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: deffb47e71ab67e4c8f99251cb95f43d, type: 3}
+    background: {fileID: 21300000, guid: 2bf9038868a0a104aaa148b354db42c2, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: a3496916096d62b4faad66ae4112c49b, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-020-Name
+  hp: 58
+  eliteHp: 74
+  dealAmount: -40
+  rate: 1
+  elementtype: 1
+  behavior: {fileID: 11400000, guid: 4ec1b38ff9b3a904393c0bffa2e4e4a8, type: 2}
+  protectionValue: 100
+  isCatchable: 1
+  isTutorial: 0
+  condition:
+    minimumFieldNumber: 0
+  tier: 5
+  Value: 53
+  position: 1
+  isBoss: 0
+  description: Enemy-020-Description
+  sound: FireVoice05
+  FirstBuffs:
+  - Key: 18
+    Value: 2
+  - Key: 8
+    Value: 3
+  - Key: 45
+    Value: 2
+  EliteBuffs:
+  - Key: 18
+    Value: 4
+  - Key: 8
+    Value: 5
+  - Key: 45
+    Value: 4
+  EnemyNumber: 20

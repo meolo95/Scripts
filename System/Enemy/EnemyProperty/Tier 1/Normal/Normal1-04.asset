@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d31f7483e074d0c4e94ee51946037ffd, type: 3}
+  m_Name: Normal1-04
+  m_EditorClassIdentifier: 
+  volume: 11
+  portrait:
+    baseCharacter: {fileID: 21300000, guid: 65d8cfba632b69641a0cede95bcfa1e6, type: 3}
+    background: {fileID: 21300000, guid: e0aeb4262e1d61b48a7c29b9111c51cd, type: 3}
+    frontground: {fileID: 0}
+    front: {fileID: 0}
+    back: {fileID: 0}
+    parts: {fileID: 21300000, guid: e520cb065996e934292b7aaff30dfc06, type: 3}
+  spineObject: {fileID: 0}
+  isUsingAnimation: 0
+  name: Enemy-018-Name
+  hp: 44
+  eliteHp: 57
+  dealAmount: -26
+  rate: 1
+  elementtype: 0
+  behavior: {fileID: 11400000, guid: 4aa573aa7c3c4e24a8f59516f4c9c775, type: 2}
+  protectionValue: 24
+  isCatchable: 1
+  condition:
+    minimumFieldNumber: 0
+  tier: 4
+  Value: 31
+  position: 1
+  isBoss: 0
+  description: Enemy-018-Description
+  sound: NormalVoice04
+  FirstBuffs: []
+  EliteBuffs:
+  - Key: 5
+    Value: 4
+  - Key: 3
+    Value: 4
+  EnemyNumber: 18
